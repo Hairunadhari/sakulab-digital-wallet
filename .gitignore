@@ -1,0 +1,41 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Golang
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+backend/api
+backend/bin/
+backend/cmd/api/web/
+
+# Frontend Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# Testing & Coverage
+coverage.*
+coverage/
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+# Build
+dist/
+
+# IDE
+.idea/
+.vscode/
+
+# Operating System
+.DS_Store
+Thumbs.db
