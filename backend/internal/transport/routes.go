@@ -19,4 +19,5 @@ func (a *API) routes(g *echo.Group) {
     }))
     a.funding(g)
     a.transfers(g)
+    a.history(g)
 }
